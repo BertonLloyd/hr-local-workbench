@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f8f6f1;
+  --color-card: #fffdf9;
+  --color-navy: #1e3a5f;
+  --color-muted: #6d645b;
+  --color-line: #e4dccf;
+  --color-signal-green: #1f8a5b;
+  --color-signal-amber: #d9822b;
+  --color-signal-red: #d94343;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f8f6f1;
+  color: #1e3a5f;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  line-break: strict;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #1e3a5f;
+  outline-offset: 2px;
+}
+
+@keyframes scan-move {
+  0% {
+    top: 0;
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  100% {
+    top: calc(100% - 4px);
+    opacity: 0.15;
+  }
+}
+
+.scan-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #1e3a5f, transparent);
+  animation: scan-move 0.6s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes land {
+  0% {
+    opacity: 0.35;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.landing .candidate-card {
+  animation: land 0.6s ease both;
+}
+
+@keyframes soft-flash {
+  0% {
+    opacity: 0.45;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.soft-flash {
+  animation: soft-flash 0.35s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scan-line,
+  .landing .candidate-card,
+  .soft-flash {
+    animation: none;
+  }
+}

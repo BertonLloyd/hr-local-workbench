@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-standalone
+vendor/official/**/dist
+vendor/official/**/dist-standalone
+vendor/sandboxes/**/dist
+.DS_Store
+*.local
+.vite
+coverage

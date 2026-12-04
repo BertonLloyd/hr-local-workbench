@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-standalone
+.DS_Store
+*.local
+.vite
+tsconfig.tsbuildinfo
+node_modules/.tmp

@@ -1,0 +1,38 @@
+{
+  "name": "si-hf-base-cost-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "纯前端社保公积金基数调整与全员用工成本测算器",
+  "license": "MIT",
+  "author": "李维天",
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:standalone": "tsc -b && vite build --mode standalone",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "echarts": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "xlsx": "file:vendor/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.17",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "tailwindcss": "^4.1.17",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-singlefile": "^2.3.0",
+    "vitest": "^4.0.14"
+  }
+}
