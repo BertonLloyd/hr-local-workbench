@@ -1,0 +1,40 @@
+{
+  "name": "year-end-bonus-tax-sandbox",
+  "version": "1.0.0",
+  "private": false,
+  "description": "年终奖个税避坑与分配沙盘：在浏览器本地识别计税盲区、比较单独计税与并入综合所得，并导出调整建议。",
+  "license": "MIT",
+  "author": "李维天 (BertonLloyd)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 42731",
+    "build": "tsc -b && vite build",
+    "build:standalone": "tsc -b && vite build --mode standalone --outDir dist-standalone",
+    "preview": "vite preview --host 127.0.0.1 --port 42731",
+    "test": "vitest run",
+    "lint": "oxlint",
+    "generate:sample": "node --experimental-strip-types scripts/generate-sample.ts"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "echarts": "^6.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "xlsx": "file:vendor/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}
